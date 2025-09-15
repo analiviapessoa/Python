@@ -1,0 +1,5 @@
+a=float(input('Digite o valor de "a" da equação: '))
+b=float(input('Digite o valor de "b" da equação: '))
+c=float(input('Digite o valor de "c" da equação: '))
+delta=(b**2)-(4*a*c)
+print(f'O valor de Delta é {delta}')

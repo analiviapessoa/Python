@@ -1,0 +1,6 @@
+carros=int(input('Digite a quantidade de carros vendidos por mês: '))
+vendas=float(input('Digite o valor total de suas vendas: '))
+salario=float(input('Digite o seu salário fixo: '))
+comissao=float(input('Quanto de comissão você recebe por cada carro vendido?  '))
+salariofinal=(salario)+(carros*comissao)+(0.05*vendas)
+print(f'\nO seu salário final é de {salariofinal}')

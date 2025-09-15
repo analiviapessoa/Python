@@ -1,0 +1,6 @@
+nome = str(input('Digite o seu nome: '))
+salario = float(input('Digite o seu salário fixo: '))
+aulas = int(input('Digite o número total de aulas que você ministra por mês: '))
+print(f'Nome: {nome}')
+print(f'Salário: {salario}')
+print(f'Total de aulas: {aulas}')

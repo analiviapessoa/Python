@@ -1,0 +1,6 @@
+file=open('exe2.txt','r',encoding='utf8')
+dados=file.read()
+palavras=dados.split()
+print(f'a) {dados}')
+print(f'b) {len(palavras)}')
+print(f'c) {len(dados)}')

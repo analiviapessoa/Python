@@ -1,0 +1,6 @@
+arquivo=open('exe1.txt','r',encoding='utf8')
+print(arquivo.read())
+print(arquivo.readline())
+print(arquivo.readlines())
+print(arquivo.readlines())
+arquivo.close()

@@ -1,0 +1,1 @@
+lif 100*(cont6/cont)>100*(cont2/cont) and (cont6/cont)>100*(cont3/cont) and (cont6/cont)>100*(cont4/cont) and (cont6/cont)>100*(cont5/cont) and (cont6/cont)>100*(cont1/cont)

@@ -1,0 +1,17 @@
+teste='Sorria! Hoje é segunda!'
+
+print(teste)
+print('1)',teste[0])
+print('2)',teste[-1])
+print('3)',teste[0:5])
+print('4)',teste[0:6])
+print('5)',teste[:6])
+print('6)',teste[6:])
+print('7)',teste[3:6])
+print('8)',teste[3:-1])
+print('9)',teste[-3:-1])
+print('10)',teste[15:22:2])
+print('11)',teste[:15:2])
+print('12)',teste[::3])
+print('13)',teste[::-1])
+print('14)',teste[100])
